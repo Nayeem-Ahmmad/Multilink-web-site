@@ -1,0 +1,13 @@
+
+*{
+    padding: 0;
+    margin: 0;
+}
+
+/* Navigation bar code start */
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 200px;
+}
